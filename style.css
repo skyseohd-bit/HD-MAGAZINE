@@ -218,12 +218,17 @@ h1[tabindex="-1"]:focus, h2[tabindex="-1"]:focus, .fc-section[tabindex="-1"]:foc
   margin: 0;
   padding: 0;
   border: 0;
+  -webkit-appearance: none;
+  appearance: none;
   background: #ddd;
-  color: #111;
+  color: #b51f22;
+  accent-color: currentColor;
   pointer-events: none;
 }
+#article-reading-progress::-webkit-progress-bar { background: #ddd; }
+#article-reading-progress::-webkit-progress-value { background: currentColor; }
+#article-reading-progress::-moz-progress-bar { background: currentColor; }
 .hd-nav.is-stuck .hd-mini { display: inline; }
-#article-reading-progress { accent-color: #111; }
 
 /* 분야 머리글과 건너뛰기 링크 */
 .category-open .hd-mast { display: none; }
